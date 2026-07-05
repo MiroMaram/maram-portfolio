@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maram N. Moustafa — Executive Support & AI Workflow Specialist</title>
+<meta name="description" content="Maram Moustafa — Computer Engineer, Virtual Assistant, and AI Workflow Specialist. I turn chaos into structured systems, reports, and results.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- ===================================================== -->
+<!-- BUILD RAIL — scroll progress / section nav             -->
+<!-- ===================================================== -->
+<nav class="rail" aria-label="Section navigation">
+  <div class="rail-line"><div class="rail-fill" id="railFill"></div></div>
+  <ul class="rail-nodes">
+    <li><a href="#intro" data-label="Intro" class="rail-node active" data-section="intro"><span class="rail-dot"></span><span class="rail-text">Intro</span></a></li>
+    <li><a href="#identity" data-label="Identity" class="rail-node" data-section="identity"><span class="rail-dot"></span><span class="rail-text">Identity</span></a></li>
+    <li><a href="#skills" data-label="Skills" class="rail-node" data-section="skills"><span class="rail-dot"></span><span class="rail-text">Skills</span></a></li>
+    <li><a href="#proof" data-label="Proof" class="rail-node" data-section="proof"><span class="rail-dot"></span><span class="rail-text">Proof</span></a></li>
+    <li><a href="#contact" data-label="Contact" class="rail-node" data-section="contact"><span class="rail-dot"></span><span class="rail-text">Contact</span></a></li>
+  </ul>
+</nav>
+
+<!-- ===================================================== -->
+<!-- 1. HERO                                                 -->
+<!-- ===================================================== -->
+<header class="hero" id="intro">
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="hero-photo-wrap">
+      <img src="{{ url_for('static', filename='images/your-photo.jpg') }}" alt="Portrait of Maram Moustafa" class="hero-photo">
+    </div>
+
+    <div class="hero-copy">
+      <p class="eyebrow mono">Computer Engineer · Virtual Assistant</p>
+      <h1 class="hero-name">Maram Moustafa</h1>
+      <p class="hero-title">Executive Support &amp; AI Workflow Specialist</p>
+      <p class="hero-tagline">"I turn chaos into structured systems, reports, and results."</p>
+
+      <button class="audio-btn" id="audioBtn" aria-pressed="false">
+        <span class="audio-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="icon-play"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" class="icon-pause"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></svg>
+        </span>
+        <span class="audio-label">♡ Play Me ♡</span>
+        <span class="waveform" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </span>
+      </button>
+      <audio id="introAudio" src="{{ url_for('static', filename='audio/intro.mp3') }}" preload="none"></audio>
+    </div>
+  </div>
+
+  <!-- chaos -> order chip strip: literal proof of the tagline -->
+
+
+  <a href="#identity" class="scroll-cue mono" aria-label="Scroll to About">Scroll ↓</a>
+</header>
+
+<main>
+
+<!-- ===================================================== -->
+<!-- 2. ABOUT ME                                            -->
+<!-- ===================================================== -->
+<section class="section about" id="identity">
+  <p class="eyebrow mono">Identity</p>
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-grid">
+    <div class="about-block reveal">
+      <p class="about-label mono">Who I am</p>
+      <p class="about-text">Computer Engineer with hands-on experience in admin, documentation, and executive support.</p>
+    </div>
+    <div class="about-block reveal">
+      <p class="about-label mono">What I do</p>
+      <p class="about-text">I support executives, manage operations, and build structure in fast-paced environments.</p>
+    </div>
+    <div class="about-block reveal">
+      <p class="about-label mono">What makes me different</p>
+      <p class="about-text">Engineering mindset + AI tools + real operational experience.</p>
+    </div>
+  </div>
+
+  <p class="pull-quote reveal">"I don't just assist—I design workflows that keep businesses running smoothly."</p>
+</section>
+
+<!-- ===================================================== -->
+<!-- 3. SERVICES                                            -->
+<!-- ===================================================== -->
+<section class="section services" id="skills">
+  <p class="eyebrow mono">Skills</p>
+  <h2 class="section-title">What I Offer</h2>
+
+  <div class="card-grid">
+
+    <article class="service-card reveal">
+      <span class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7zm3-3h10a1 1 0 0 1 1 1v2H6V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </span>
+      <h3>Executive Support</h3>
+      <p>Scheduling, inbox management, and stakeholder coordination.</p>
+    </article>
+
+    <article class="service-card reveal">
+      <span class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.6"/></svg>
+      </span>
+      <h3>Documentation &amp; Reports</h3>
+      <p>Minutes of meetings, structured reports, SOPs, transcription, and summaries.</p>
+    </article>
+
+    <article class="service-card reveal">
+      <span class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke="currentColor" stroke-width="1.6"/></svg>
+      </span>
+      <h3>AI-Powered Workflow Support</h3>
+      <p>Automation, productivity systems, and AI-assisted task management.</p>
+    </article>
+
+    <article class="service-card reveal">
+      <span class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.7 2-1.8 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.8 1.8-1.8H16a5 5 0 0 0 5-5c0-3.9-4-6-9-6z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="7.5" cy="10.5" r=".9" fill="currentColor"/><circle cx="11" cy="7.5" r=".9" fill="currentColor"/><circle cx="15" cy="8.5" r=".9" fill="currentColor"/></svg>
+      </span>
+      <h3>Design &amp; Content Support</h3>
+      <p>Canva posters, presentations, and visual documents.</p>
+    </article>
+
+    <article class="service-card reveal">
+      <span class="service-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M3 6h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M18 10l4-2.5v9L18 14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </span>
+      <h3>Media Support</h3>
+      <p>Video editing and AI-generated audio/video content.</p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- 4. PORTFOLIO / PROOF                                   -->
+<!-- ===================================================== -->
+<section class="section portfolio" id="proof">
+  <p class="eyebrow mono">Proof</p>
+  <h2 class="section-title">Selected Work</h2>
+
+  <div class="tabs" role="tablist" aria-label="Portfolio categories">
+    <button class="tab active" role="tab" aria-selected="true" data-target="tab-docs">Documentation</button>
+    <button class="tab" role="tab" aria-selected="false" data-target="tab-eng">Engineering</button>
+    <button class="tab" role="tab" aria-selected="false" data-target="tab-design">Canva Designs</button>
+  </div>
+
+  <div class="tab-panels">
+
+    <div class="tab-panel active" id="tab-docs" role="tabpanel">
+      <div class="proof-scroller">
+        <a href="https://drive.google.com/drive/folders/1sml9Nuu2i7vLyaTsKvWU80RpSxTu14z5?usp=drive_link" target="_blank" rel="noopener" class="proof-card reveal">
+          <div class="proof-thumb mono">MoM</div>
+          <figcaption>Structured MoM created for executive meeting coordination</figcaption>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1yny9ODUJtPmQ6IAMk77S1ydpOZ7R-X4R?usp=drive_link" target="_blank" rel="noopener" class="proof-card reveal">
+          <div class="proof-thumb mono">SOP</div>
+          <figcaption>Step-by-step SOP written for a repeatable admin process</figcaption>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1mImjQWObeVTLDBASYmZqimQ0k6Mkl-Zs?usp=drive_link" target="_blank" rel="noopener" class="proof-card reveal">
+          <div class="proof-thumb mono">RPT</div>
+          <figcaption>Weekly operations report summarizing tasks and blockers</figcaption>
+        </a>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-eng" role="tabpanel" hidden>
+      <div class="proof-scroller">
+        <a href="https://drive.google.com/drive/folders/1TY79HwUrR5Bexxm0y_DQUq5uZqpIgNPz?usp=drive_link" target="_blank" rel="noopener" class="proof-card reveal">
+          <div class="proof-thumb mono">ENG</div>
+          <figcaption>Engineering project — technical documentation and diagrams</figcaption>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1Eu__1hgB0gNqHqr9yf9-JKLZ0AjT1leU?usp=drive_link" target="_blank" rel="noopener" class="proof-card reveal">
+          <div class="proof-thumb mono">LAB</div>
+          <figcaption>Lab report output, organized for fast reviewer scanning</figcaption>
+        </a>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="tab-design" role="tabpanel" hidden>
+      <div class="proof-scroller">
+        </a>
+        <a href="https://drive.google.com/drive/folders/15CBPRFP4-Ni0bOA6CWfNs1qDXN_lsRWo?usp=drive_link" target="_blank" rel="noopener" class="proof-card reveal">
+          <div class="proof-thumb mono">PST</div>
+          <figcaption>Event poster designed end-to-end in Canva</figcaption>
+        </a>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1Ew_YxauaVzJ_OTI3nDIn5pUoPnaCl51T?usp=drive_link" target="_blank" rel="noopener" class="proof-card reveal">
+          <div class="proof-thumb mono">DCK</div>
+          <figcaption>Presentation deck built for a stakeholder update</figcaption>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== -->
+<!-- 5. INTERACTIVE / WOW                                   -->
+<!-- ===================================================== -->
+<section class="section interactive">
+  <p class="eyebrow mono light">— Watch —</p>
+  <h2 class="section-title light">♡ Watch Me ♡</h2>
+
+  <div class="video-frame reveal">
+    <video controls poster="{{ url_for('static', filename='images/video-thumbnail.png') }}">
+      <source src="{{ url_for('static', filename='videos/intro.mp4') }}" type="video/mp4">
+      Your browser doesn't support embedded video.
+    </video>
+    <span class="ai-badge mono">Generated by me · AI</span>
+  </div>
+
+  <p class="interactive-line">Everything here is designed, organized, and optimized by me.</p>
+</section>
+
+<!-- ===================================================== -->
+<!-- 6. BRAND STATEMENT                                     -->
+<!-- ===================================================== -->
+<section class="section statement">
+  <p class="statement-text">
+    I am a Computer Engineer who builds structure, clarity, and efficiency in every system I touch—even outside of code.
+  </p>
+</section>
+
+<!-- ===================================================== -->
+<!-- 7. CONTACT                                             -->
+<!-- ===================================================== -->
+<section class="section contact" id="contact">
+  <p class="eyebrow mono">Contact</p>
+  <h2 class="section-title">Let's Work Together</h2>
+  <p class="contact-sub">Have something that needs structure? Tell me what it is.</p>
+
+  <div class="contact-links">
+    <div class="contact-link">
+      <svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 6l8 7 8-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span>marammoustafa40@gmail.com</span>
+    </div>
+    <div class="contact-link">
+       <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+       <span>+971 502 613 045</span>
+    </div>
+    <a href="https://www.linkedin.com/in/maram-moustafa-141aba27b/" class="contact-link" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 10v7M7 7.2v.1M12 17v-4.5a2 2 0 0 1 4 0V17M12 12.5V17" stroke="currentColor" stroke-width="1.6"/></svg>
+      <span>LinkedIn</span>
+    </a>
+  </div>
+
+  <a href="mailto:[email protected]" class="cta-btn">Let's Work Together</a>
+
+  <footer class="footer mono">© <span id="year"></span> Maram Moustafa</footer>
+</section>
+
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
